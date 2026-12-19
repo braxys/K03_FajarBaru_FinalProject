@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | [01 · Laporan akhir](01_Laporan_Akhir/) | Laporan akhir sesuai template resmi | Tersedia |
 | [02 · Artikel ilmiah](02_Artikel_Ilmiah/) | Artikel ilmiah, bukti *submit*, dan LoA jika tersedia (opsional) | Tersedia artikel & bukti *submit* (OJS *TeknoKreatif*, ID `3248`); LoA menyusul setelah proses *review* |
-| [03 · Produk dan User Guide](03_Produk_dan_User_Guide/) | Tautan produk/repositori beserta panduan pengguna | Lengkap (`README.md` & `USER_GUIDE.pdf`) |
+| [03 · Produk dan User Guide](03_Produk_dan_User_Guide/) | Tautan produk/repositori beserta panduan pengguna | Lengkap (`README.md` & `K03_FajarBaru_User_Guide.pdf`) |
 | [04 · BAST](04_BAST/) | Berita Acara Serah Terima bertanda tangan mitra, rencana hosting, dan penanggung jawab mitra | Tersedia |
 | [05 · Izin dan etika](05_Izin_dan_Etika/) | Izin mitra, izin publikasi data/foto, pernyataan orisinalitas, dan pengungkapan penggunaan AI | Tersedia |
 | [06 · Presentasi akhir](06_Presentasi_Akhir/) | Slide yang digunakan saat presentasi akhir | Tersedia |
