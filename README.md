@@ -1,53 +1,35 @@
 # Pengumpulan Proyek SDGs Desa
-**Kapita Selekta · Institut Teknologi Sumatera**
 
-Ketua kelompok mengirimkan satu tautan folder GitHub publik yang memuat berkas kelompok. Setiap mahasiswa mengirimkan tautan video logbook secara terpisah.
-
-| Agenda | Batas waktu | Tempat pengumpulan |
-| --- | --- | --- |
-| Berkas kelompok | [tanggal dan jam] | [kanal pengumpulan] |
-| Logbook individu | [tanggal dan jam] | [formulir atau lembar tautan] |
-| Susulan LoA | [tanggal dan jam] | Folder artikel pada tautan kelompok yang sama |
+**Kapita Selekta (IF25-41031) · Ganjil 2026/2027 · Institut Teknologi Sumatera**
 
 ## Identitas kelompok
 
 | Keterangan | Isian |
 | --- | --- |
-| Kelompok dan kelas | [nomor kelompok] · [kelas] |
-| Desa mitra | [desa, kecamatan, kabupaten] |
-| Judul proyek | [judul] |
-| Produk | [nama dan fungsi utama] |
-| Ketua dan anggota | [nama ketua] · [nama anggota] |
+| Kelompok dan kelas | Kelompok 3 - RD |
+| Desa mitra | Desa Fajar Baru, Kecamatan Jati Agung, Kabupaten Lampung Selatan, Provinsi Lampung |
+| Dosen pengampu | Raidah Hanifah, S.T., M.T. |
+| Judul proyek | Pengembangan Portal Informasi Desa Berbasis Web dan QR Code untuk Mendukung Digitalisasi Penyebaran Informasi Masyarakat Desa Fajar Baru |
+| Produk | **Portal Informasi Desa Fajar Baru** — portal web *link aggregator* responsif (*mobile-first*), peta fasilitas interaktif (Leaflet + OpenStreetMap), QR Code pelacak, dan dasbor admin mandiri ([Portal Publik](https://portal-informasi-desa-fajar-baru.vercel.app/) · [Kode Sumber](https://github.com/braxys/portal-informasi-desa-fajar-baru)) |
+| Ketua kelompok | Bagas Hari Muthi (`124140128`) |
+| Anggota | Arief Fandi Satria (`124140020`) · Krisna Dwi Cristian (`124140152`) · Pindo Kresno Wibowo Khumail Amran Irawan (`124140158`) · Raja Daffa Apriza Mangku Wijaya (`124140182`) · Arya Dimar Fath (`124140212`) |
 
 ## Daftar berkas kelompok
 
-| Folder | Isi yang dikumpulkan |
-| --- | --- |
-| [01 · Laporan akhir](01_Laporan_Akhir/) | Laporan sesuai template resmi |
-| [02 · Artikel ilmiah](02_Artikel_Ilmiah/) | Artikel, bukti submit dan LoA jika tersedia (opsional) |
-| [03 · Produk dan User Guide](03_Produk_dan_User_Guide/) | Produk atau repositori beserta panduan pengguna |
-| [04 · BAST](04_BAST/) | Berita acara bertanda tangan mitra, rencana hosting dan penanggung jawab mitra |
-| [05 · Izin dan etika](05_Izin_dan_Etika/) | Izin mitra, izin publikasi data/foto, pernyataan orisinalitas dan pengungkapan penggunaan AI |
-| [06 · Presentasi akhir](06_Presentasi_Akhir/) | Slide yang digunakan saat presentasi akhir |
-| [07 · Tautan luaran](07_Tautan_Luaran/) | Tautan publik produk, video demonstrasi, artikel media massa dan artikel ilmiah jika tersedia |
+| Folder | Isi yang dikumpulkan | Status saat ini |
+| --- | --- | --- |
+| [01 · Laporan akhir](https://www.google.com/search?q=01_Laporan_Akhir%2F) | Laporan akhir sesuai template resmi | Tersedia (`Laporan_Akhir_Proyek_SDGs_Desa_Kelompok3_Desa_Fajar_Baru.pdf`) |
+| [02 · Artikel ilmiah](https://www.google.com/search?q=02_Artikel_Ilmiah%2F) | Artikel ilmiah, bukti *submit*, dan LoA jika tersedia (opsional) | Artikel tersedia; **perlu menambahkan bukti *submit* OJS TeknoKreatif (ID `3248`)**; LoA menyusul setelah proses *review* |
+| [03 · Produk dan User Guide](https://www.google.com/search?q=03_Produk_dan_User_Guide%2F) | Tautan produk/repositori beserta panduan pengguna | Lengkap (`README.md` & `USER_GUIDE.pdf`) |
+| [04 · BAST](https://www.google.com/search?q=04_BAST%2F) | Berita Acara Serah Terima bertanda tangan mitra, rencana hosting, dan penanggung jawab mitra | Tersedia (`BAST_K03_RD.pdf`) |
+| [05 · Izin dan etika](https://www.google.com/search?q=05_Izin_dan_Etika%2F) | Izin mitra, izin publikasi data/foto, pernyataan orisinalitas, dan pengungkapan penggunaan AI | Tersedia `SP_Artikel_Kelompok3.pdf` (**lengkapi pernyataan orisinalitas & pengungkapan AI bila belum tercantum**) |
+| [06 · Presentasi akhir](https://www.google.com/search?q=06_Presentasi_Akhir%2F) | Slide yang digunakan saat presentasi akhir | Tersedia (`PPT-Kelompok-3.pdf`) |
+| [07 · Tautan luaran](https://www.google.com/search?q=07_Tautan_Luaran%2F) | Tautan publik produk, video demonstrasi, artikel media massa, dan artikel ilmiah | **Perlu dilengkapi & diganti nama** (`NamaDesa_Tautan_Luaran.md` → `K03_FajarBaru_Tautan_Luaran.md`) |
 
-## Cara menggunakan folder
+## Tautan cepat luaran
 
-1. Salin seluruh isi template ke repositori publik kelompok. Lengkapi identitas di atas.
-2. Gunakan pola `K[nomor]_[Desa]_[Nama Berkas]`. Misalnya, kelompok 3 dari Desa Sukamaju dapat menggunakan `K03_Sukamaju_Laporan_Akhir.docx`.
-3. Ganti awalan contoh `K00_NamaDesa` pada berkas yang digunakan. Lengkapi teks dalam kurung siku dan hapus petunjuk draf dari dokumen final. Biarkan nama `README.md` agar petunjuk tampil di GitHub. Perbarui tautan yang mengarah ke berkas yang diganti namanya.
-4. Ikuti [daftar periksa ketua](CHECKLIST.md). Kirim tautan folder melalui kanal pengumpulan dan simpan bukti pengiriman.
+* **Portal produk (publik):** https://portal-informasi-desa-fajar-baru.vercel.app/
+* **Repositori kode sumber produk:** https://github.com/braxys/portal-informasi-desa-fajar-baru
+* **Artikel ilmiah (status submit):** *TeknoKreatif: Jurnal Pengabdian kepada Masyarakat* (LPPM ITERA), ID Pengajuan **`3248`**, tanggal *submit* **19 Desember 2026** (menunggu proses *review* / LoA)
 
-**Privasi warga.** Dapatkan izin tertulis sebelum menggunakan data atau foto warga. Unggah hanya materi yang diizinkan untuk publik. Samarkan data pribadi dan tanda tangan yang tidak diizinkan untuk dipublikasikan sebelum unggahan pertama. Simpan dokumen asli bertanda tangan untuk verifikasi oleh tim pengampu melalui akses terbatas.
-
-## Kewajiban individu
-
-Ikuti [panduan logbook individu](Logbook_Individu/). Setiap mahasiswa mengunggah rekaman kegiatan langsung berdurasi **3–5 menit** ke YouTube pribadi. Video demonstrasi produk kelompok dan logbook individu dikumpulkan secara terpisah.
-
-## Penilaian
-
-- Artikel yang memperoleh LoA mendapatkan bonus **+10 poin**. Perwakilan kelompok dapat menyusulkan LoA di folder yang sama sampai batas waktu di atas.
-- Berkas rusak atau tautan yang tidak dapat dibuka dianggap belum dikumpulkan.
-- Mencontek atau bekerja sama antarkelompok saat ujian mendapat nilai **0**.
-
-**Tim Pengampu Kapita Selekta**
+**Kelompok 3 - Program Studi Teknik Informatika - Institut Teknologi Sumatera**
